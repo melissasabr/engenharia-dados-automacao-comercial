@@ -1,4 +1,4 @@
-# Engenharia de Dados e IA Aplicada à Otimização Comercial
+# Engenharia de Dados e IA Aplicada à Otimização Comercial | Dados Reais
 
 **Automação de processos, agentes de IA, SQL e Power BI para analisar conversão, eficiência operacional e retorno sobre investimento (ROI).**
 
@@ -6,7 +6,7 @@
 > **Tipo de projeto:** Estudo aplicado de automação e inteligência de negócios  
 > **Cenário de aplicação:** Empresas de serviços com atendimento e agendamento sob demanda  
 > **Metodologia:** Comparação exploratória de três modelos de atendimento  
-> **Ciclo planejado:** 30 dias, divididos em três fases de 10 dias  
+> **Ciclo planejado:** 15 dias, divididos em três fases de 10 dias  
 > **Status:** Em desenvolvimento — estruturação da coleta de dados e baseline
 
 ---
@@ -66,11 +66,11 @@ Desenvolver e documentar uma solução de ponta a ponta (*end-to-end*) que integ
 
 ## 4. Metodologia de comparação
 
-O estudo está organizado em três fases consecutivas, com dez dias planejados para cada modelo de atendimento.
+O estudo está organizado em três fases consecutivas, com cinco dias planejados para cada modelo de atendimento.
 
 A comparação é exploratória: períodos consecutivos não eliminam, por si só, fatores externos como sazonalidade, campanhas, alterações de demanda e diferenças no perfil dos leads. Essas limitações serão consideradas na análise dos resultados.
 
-### Fase 1 — Diagnóstico e baseline (dias 1 a 10)
+### Fase 1 — Diagnóstico e baseline (dias 1 a 05)
 
 Levantamento do desempenho do atendimento manual para estabelecer uma referência inicial.
 
@@ -82,7 +82,7 @@ Levantamento do desempenho do atendimento manual para estabelecer uma referênci
 - Motivos registrados para não conversão.
 - Ticket médio e receita efetivamente realizada, quando disponíveis.
 
-### Fase 2 — Chatbot determinístico (dias 11 a 20)
+### Fase 2 — Chatbot determinístico (dias 06 a 10)
 
 Avaliação de um fluxo automatizado baseado em regras, condições e caminhos predefinidos.
 
@@ -95,7 +95,7 @@ Avaliação de um fluxo automatizado baseado em regras, condições e caminhos p
 
 **Hipótese de análise:** a padronização e a redução do tempo de resposta podem melhorar a eficiência operacional e o avanço dos leads no processo comercial.
 
-### Fase 3 — Agente de inteligência artificial (dias 21 a 30)
+### Fase 3 — Agente de inteligência artificial (dias 11 a 15)
 
 Avaliação de um agente baseado em modelo de linguagem, com contexto conversacional e acesso controlado a ferramentas autorizadas.
 
@@ -127,7 +127,7 @@ O projeto considera a proteção de dados desde a concepção da arquitetura.
 Princípios adotados:
 
 - Não publicar nomes, telefones, mensagens ou outros dados pessoais de clientes.
-- Utilizar dados sintéticos ou devidamente tratados nas demonstrações públicas.
+- Utilizar dados reais.
 - Restringir o acesso a informações operacionais e credenciais.
 - Evitar armazenar informações pessoais desnecessárias.
 - Avaliar a base legal, a finalidade e as medidas de segurança antes de qualquer tratamento de dados reais.
