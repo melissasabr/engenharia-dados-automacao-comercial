@@ -6,7 +6,7 @@
 > **Tipo de projeto:** Estudo aplicado de automação e inteligência de negócios  
 > **Cenário de aplicação:** Empresas de serviços com atendimento e agendamento sob demanda  
 > **Metodologia:** Comparação exploratória de três modelos de atendimento  
-> **Ciclo planejado:** 15 dias, divididos em três fases de 10 dias  
+> **Ciclo planejado:** 15 dias, divididos em três fases de 05 dias  
 > **Status:** Em desenvolvimento — estruturação da coleta de dados e baseline
 
 ---
